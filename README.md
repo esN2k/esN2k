@@ -1,19 +1,19 @@
-### I am a Computer Engineering & AI Language Specialist
+### Hi, I'm Doğukan
 
-An AI-focused Computer Engineer with hands-on Retrieval-Augmented Generation (RAG) and LLM experience. I specialize in bridging complex backend architectures with cross-platform interfaces.
+I'm a computer engineer in Istanbul. I graduated from Selçuk University in July 2026, and since January 2026 I have been rating the answers AI models give in English and Turkish.
 
-- 🔭 **Current Focus**: Architecting scalable AI workflows, NLP pipelines, and data engineering solutions.
-- ⚡ **Core Tech**: Python, Dart/Flutter, FastAPI, Streamlit, C#/.NET, React, SQL, Power BI, Docker.
-- 💬 **Ask Me About**: LangChain, FAISS, Ollama, Machine Learning, and B2B Technical Operations.
-- 📫 **Reach Out**: [dodikbalaman@gmail.com](mailto:dodikbalaman@gmail.com) | [LinkedIn](https://linkedin.com/in/esn2k) | [Portfolio](https://esn2k.engineer/) 
+Most of what I build now is for dried fruit and nut shops, because I worked in them. I design and run my projects myself and use AI coding tools heavily for the code.
 
-<br/>
+#### Projects
 
-### 🛠 Tech Stack
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white) 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) 
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white) 
-![Docker](https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white) 
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-%23F37626.svg?style=for-the-badge&logo=Jupyter&logoColor=white)
+- [Selçuk AI Assistant](https://github.com/esN2k/SelcukAiAssistant): my graduation project, built with a classmate. It answers questions about the university in Turkish and English, using retrieved documents and a language model that runs locally. Python, FastAPI, FAISS, Ollama, Flutter.
+- [Nut Mix Calculator](https://github.com/esN2k/kokteyl-hesap): works out the price per kilo of a nut mix and suggests amounts for a target price. [Try it](https://esn2k.github.io/kokteyl-hesap/) (in Turkish). Plain JavaScript, no server.
+- [Superstore Profit Model](https://github.com/esN2k/VB_DS): cleans the Superstore sample sales data and compares two models that predict profit. Python, pandas, scikit-learn.
+- [BiartBiPortal](https://github.com/esN2k/BiartBiPortal-Temiz): a reporting portal prototype with user roles, built as an internship assignment. C#, ASP.NET Core, SQLite.
+- [EssenYemek](https://github.com/esN2k/EssenYemek): a prototype app for ordering weekly meal kits. Flutter, Firebase.
+
+More projects and my work history are on [esn2k.engineer](https://esn2k.engineer/).
+
+#### Contact
+
+[dodikbalaman@gmail.com](mailto:dodikbalaman@gmail.com) | [LinkedIn](https://linkedin.com/in/esn2k)
